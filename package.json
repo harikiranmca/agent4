@@ -1,0 +1,8 @@
+{
+  "name": "basic-calculator",
+  "version": "1.0.0",
+  "description": "A basic calculator built with vanilla HTML, CSS, and JavaScript.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
